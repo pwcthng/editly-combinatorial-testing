@@ -1,0 +1,14 @@
+{
+  "test_id": "CT-037",
+  "exit_code": 0,
+  "stdout": "ffmpeg version 5.1.9\nffprobe version 5.1.9\n320x80 30fps\n  0%  13%  26%  40%  53% Done with transition, switching to next transitionFromClip (1)\n 66%  80%  93% Done with transition, switching to next transitionFromClip (2)\nNo more transitionFromClip, done\n\nDone. Output file can be found at:\n/app/runs/.cache/8c9840edf56d4719/out.gif\n",
+  "stderr": "av_interleaved_write_frame(): Connection reset by peer\n    Last message repeated 1 times\nError writing trailer of pipe:: Connection reset by peer\nError closing file pipe:: Connection reset by peer\n",
+  "duration_ms": 805,
+  "output_path": "/app/runs/.cache/8c9840edf56d4719/out.gif",
+  "timed_out": false,
+  "spec_path": "/app/runs/exec/t3-main/specs/CT-037.json5",
+  "editly_ref": "main",
+  "editly_commit": "dc46674052eacd15ef6e0f563a58eb378b3804ad",
+  "cache_key": "8c9840edf56d4719",
+  "cached": false
+}

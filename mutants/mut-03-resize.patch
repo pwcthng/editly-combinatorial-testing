@@ -1,0 +1,31 @@
+From c5daef44689c6ad89b346340e79fa742ad33b23d Mon Sep 17 00:00:00 2001
+From: patrick-sh <thangphung1310@gmail.com>
+Date: Tue, 24 Nov 2026 20:29:54 +0700
+Subject: [PATCH] mutation: inverted aspect comparison in contain resize, media
+ overflows the frame instead of letterboxing
+
+File: src/sources/video.ts:55
+Original: if (["contain", "contain-blur"].includes(resizeMode)) {
+if (ratioW > ratioH) {
+Mutant:   if (["contain", "contain-blur"].includes(resizeMode)) {
+if (ratioW < ratioH) {
+---
+ src/sources/video.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/sources/video.ts b/src/sources/video.ts
+index a7f3c44..a7ba953 100644
+--- a/src/sources/video.ts
++++ b/src/sources/video.ts
+@@ -53,7 +53,7 @@ export default defineFrameSource<VideoLayer>("video", async (options) => {
+ 
+   let scaleFilter;
+   if (["contain", "contain-blur"].includes(resizeMode)) {
+-    if (ratioW > ratioH) {
++    if (ratioW < ratioH) {
+       targetHeight = requestedHeight;
+       targetWidth = Math.round(requestedHeight * inputAspectRatio);
+     } else {
+-- 
+2.52.0
+

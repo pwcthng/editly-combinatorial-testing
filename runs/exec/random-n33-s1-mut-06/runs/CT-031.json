@@ -1,0 +1,14 @@
+{
+  "test_id": "CT-031",
+  "exit_code": 0,
+  "stdout": "ffmpeg version 5.1.9\nffprobe version 5.1.9\nExtracting audio/silence from all clips\nMixing clip audio with arbitrary audio\n360x360 15fps\n  0%  13% Done with transition, switching to next transitionFromClip (1)\n 26%  40%  53%  66%  80%  93% Done with transition, switching to next transitionFromClip (2)\nNo more transitionFromClip, done\n\nDone. Output file can be found at:\n/app/runs/.cache/2008bc318108accf/out.mp4\n",
+  "stderr": "",
+  "duration_ms": 848,
+  "output_path": "/app/runs/.cache/2008bc318108accf/out.mp4",
+  "timed_out": false,
+  "spec_path": "/app/runs/exec/random-n33-s1-mut-06/specs/CT-031.json5",
+  "editly_ref": "mut-06",
+  "editly_commit": "30a19d85bb273cfe695a67dcafb4ad8a2b976e44",
+  "cache_key": "2008bc318108accf",
+  "cached": false
+}

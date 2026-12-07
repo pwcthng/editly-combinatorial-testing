@@ -1,0 +1,274 @@
+{
+  "suite": "random-n33-s1",
+  "editly_ref": "mut-03",
+  "started_at": "2026-12-06T18:39:45.581Z",
+  "finished_at": "2026-12-06T18:40:23.536Z",
+  "tests": [
+    {
+      "test_id": "CT-001",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-001 media=image_red size=auto fps=15 resizeMode=stretch duration=1.5 cutFrom=0 clips=2 overlay=image audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-002",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-002 media=video_wide size=auto fps=15 resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-003",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-003 media=video_red size=w320 fps=15 resizeMode=stretch duration=auto cutFrom=0 clips=2 overlay=image audio=source+music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-004",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-004 media=video_wide size=360x360 fps=30 resizeMode=auto duration=1.5 cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=gif",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-005",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-005 media=image_red size=auto fps=auto resizeMode=auto duration=1.5 cutFrom=0 clips=1 overlay=image audio=music outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-006",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-006 media=image_wide size=360x360 fps=30 resizeMode=cover duration=1.5 cutFrom=0 clips=2 overlay=none audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-007",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-007 media=fill size=320x240 fps=30 resizeMode=auto duration=auto cutFrom=0 clips=2 overlay=none audio=music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-008",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-008 media=video_red size=w320 fps=auto resizeMode=cover duration=1.5 cutFrom=0.5 clips=1 overlay=image audio=source+music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-009",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-009 media=video_blue30 size=360x360 fps=auto resizeMode=auto duration=1.5 cutFrom=0.5 clips=1 overlay=none audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-010",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-010 media=image_wide size=320x240 fps=auto resizeMode=cover duration=1.5 cutFrom=0 clips=2 overlay=none audio=music outputVolume=0.5 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-011",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-011 media=video_red size=auto fps=auto resizeMode=stretch duration=auto cutFrom=0.5 clips=2 overlay=none audio=source outputVolume=0.5 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-012",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-012 media=image_wide size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=image audio=none outputVolume=auto format=gif",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-013",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-013 media=image_red size=320x240 fps=auto resizeMode=contain duration=auto cutFrom=0 clips=1 overlay=image audio=music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-014",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-014 media=video_red size=auto fps=30 resizeMode=contain duration=auto cutFrom=0 clips=2 overlay=none audio=source+music outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-015",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-015 media=image_wide size=w320 fps=auto resizeMode=cover duration=1.5 cutFrom=0 clips=1 overlay=none audio=music outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-016",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-016 media=video_blue30 size=w320 fps=30 resizeMode=cover duration=auto cutFrom=0 clips=2 overlay=none audio=source+music outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-017",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-017 media=image_red size=auto fps=auto resizeMode=stretch duration=auto cutFrom=0 clips=1 overlay=image audio=none outputVolume=auto format=gif",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-018",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-018 media=video_red size=auto fps=auto resizeMode=cover duration=auto cutFrom=0.5 clips=1 overlay=image audio=source outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-019",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-019 media=fill size=auto fps=30 resizeMode=auto duration=auto cutFrom=0 clips=2 overlay=none audio=music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-020",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-020 media=fill size=320x240 fps=15 resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=music outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-021",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-021 media=video_red size=auto fps=15 resizeMode=cover duration=1.5 cutFrom=0.5 clips=2 overlay=image audio=source+music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-022",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-022 media=fill size=auto fps=30 resizeMode=auto duration=1.5 cutFrom=0 clips=1 overlay=none audio=music outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-023",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-023 media=image_red size=320x240 fps=30 resizeMode=stretch duration=auto cutFrom=0 clips=1 overlay=none audio=music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-024",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-024 media=image_wide size=auto fps=auto resizeMode=cover duration=auto cutFrom=0 clips=2 overlay=none audio=music outputVolume=0.5 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-025",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-025 media=video_wide size=320x240 fps=15 resizeMode=auto duration=auto cutFrom=0.5 clips=2 overlay=none audio=music outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-026",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-026 media=video_red size=360x360 fps=auto resizeMode=auto duration=auto cutFrom=0 clips=2 overlay=image audio=source outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-027",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-027 media=video_red size=360x360 fps=30 resizeMode=auto duration=1.5 cutFrom=0.5 clips=2 overlay=image audio=source outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-028",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-028 media=image_wide size=360x360 fps=15 resizeMode=stretch duration=1.5 cutFrom=0 clips=1 overlay=image audio=none outputVolume=auto format=gif",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-029",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-029 media=image_red size=w320 fps=auto resizeMode=stretch duration=1.5 cutFrom=0 clips=1 overlay=none audio=music outputVolume=0.5 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-030",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-030 media=video_blue30 size=320x240 fps=auto resizeMode=auto duration=auto cutFrom=0 clips=2 overlay=none audio=source outputVolume=0.5 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-031",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-031 media=image_red size=360x360 fps=15 resizeMode=contain duration=auto cutFrom=0 clips=2 overlay=none audio=music outputVolume=0.5 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-032",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-032 media=video_blue30 size=320x240 fps=15 resizeMode=cover duration=1.5 cutFrom=0 clips=2 overlay=none audio=source outputVolume=auto format=mp4",
+      "status": "failed",
+      "executable": true,
+      "failure_messages": [
+        "QcAssertionError: QcAssertionError: 1 assertion(s) failed\n  [META] duration: expected {\"seconds\":2.5,\"tolerance\":0.15}, actual 3\n    at assertAll (/app/src/validators/assert.ts:100:30)\n    at /app/tests/editly/harness.ts:28:9\n    at file:///app/node_modules/.pnpm/@vitest+runner@3.2.7/node_modules/@vitest/runner/dist/chunk-hooks.js:752:20"
+      ]
+    },
+    {
+      "test_id": "CT-033",
+      "file": "tests/editly/suite.test.ts",
+      "title": "random-n33-s1 CT-033 media=image_red size=w320 fps=30 resizeMode=contain duration=1.5 cutFrom=0 clips=1 overlay=none audio=music outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    }
+  ]
+}

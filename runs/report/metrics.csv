@@ -1,0 +1,6 @@
+suite,tests,executable,false_positive_rate,mutants_run,mutants_killed,mutation_score,killed,real_bugs_found,render_ms
+random-n33-s1,33,33,0,7,5,0.7143,mut-01 mut-02 mut-04 mut-05 mut-06,bug-01,239998
+t1,7,7,0,7,1,0.1429,mut-06,,49295
+t2,33,33,0,7,7,1,mut-01 mut-02 mut-03 mut-04 mut-05 mut-06 mut-07,,223917
+t2-s8,29,29,0,7,5,0.7143,mut-01 mut-04 mut-05 mut-06 mut-07,bug-01,185401
+t3,135,135,0,7,7,1,mut-01 mut-02 mut-03 mut-04 mut-05 mut-06 mut-07,bug-01,897820

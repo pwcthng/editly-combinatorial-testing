@@ -1,0 +1,116 @@
+[
+  {
+    "test_id": "CT-026",
+    "layer": "EXIT",
+    "name": "exit_code",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "META",
+    "name": "decodable",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "META",
+    "name": "duration",
+    "expected": {
+      "seconds": 2.5,
+      "tolerance": 0.15
+    },
+    "actual": 3,
+    "passed": false
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "META",
+    "name": "size",
+    "expected": {
+      "width": 320,
+      "height": 240
+    },
+    "actual": {
+      "width": 320,
+      "height": 240
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "META",
+    "name": "fps",
+    "expected": {
+      "fps": 15,
+      "tolerance": 0.01
+    },
+    "actual": 15,
+    "passed": true
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "FRAME",
+    "name": "color@0.75s:center",
+    "expected": {
+      "color": "#0000FF",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FC0000",
+      "distance": 255
+    },
+    "passed": false
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "FRAME",
+    "name": "color@0.75s:top",
+    "expected": {
+      "color": "#FF0000",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FC0000",
+      "distance": 3
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "FRAME",
+    "name": "color@2s:center",
+    "expected": {
+      "color": "#FFFF00",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FDFE00",
+      "distance": 2
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "AUDIO",
+    "name": "has_audio",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-026",
+    "layer": "AUDIO",
+    "name": "audible@0.2-1.8s",
+    "expected": {
+      "minMeanDb": -45
+    },
+    "actual": {
+      "meanDb": -20.1
+    },
+    "passed": true
+  }
+]

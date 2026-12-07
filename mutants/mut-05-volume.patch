@@ -1,0 +1,29 @@
+From 4a36e6b619d4ebf6215b95bb77c2966bf76d2351 Mon Sep 17 00:00:00 2001
+From: patrick-sh <thangphung1310@gmail.com>
+Date: Tue, 24 Nov 2026 20:29:55 +0700
+Subject: [PATCH] mutation: outputVolume truthiness check ignores outputVolume
+ 0 (mute)
+
+File: src/audio.ts:254
+Original: const volumeArg = outputVolume != null ? `,volume=${outputVolume}` : "";
+Mutant:   const volumeArg = outputVolume ? `,volume=${outputVolume}` : "";
+---
+ src/audio.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/audio.ts b/src/audio.ts
+index 4793b4f..398d58d 100644
+--- a/src/audio.ts
++++ b/src/audio.ts
+@@ -251,7 +251,7 @@ export default ({ verbose, tmpDir }: AudioOptions) => {
+       })
+       .join(";");
+ 
+-    const volumeArg = outputVolume != null ? `,volume=${outputVolume}` : "";
++    const volumeArg = outputVolume ? `,volume=${outputVolume}` : "";
+     const audioNormArg = enableAudioNorm ? `,dynaudnorm=g=${gaussSize}:maxgain=${maxGain}` : "";
+     filterComplex += `;${streams.map((_, i) => `[a${i}]`).join("")}amix=inputs=${streams.length}:duration=first:dropout_transition=0:weights=${streams.map((s) => (s.mixVolume != null ? s.mixVolume : 1)).join(" ")}${audioNormArg}${volumeArg}`;
+ 
+-- 
+2.52.0
+

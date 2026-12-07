@@ -1,0 +1,41 @@
+{
+  "name": "editly-combinatorial-testing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Combinatorial (t-way) testing of Editly: IPOG suite generation, coverage measurement and mutation analysis",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "cli": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "fixtures": "bash fixtures/generate.sh",
+    "test:unit": "vitest run tests/unit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "prepare": "simple-git-hooks || true"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "pnpm lint && pnpm typecheck"
+  },
+  "dependencies": {
+    "commander": "^15.1.0",
+    "dotenv": "^18.0.10",
+    "json5": "^2.2.3",
+    "sharp": "^0.35.5",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.5",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "simple-git-hooks": "^2.14.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.73.0",
+    "vitest": "^3.2.7"
+  }
+}

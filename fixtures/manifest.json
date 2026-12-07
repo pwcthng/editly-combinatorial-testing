@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "generator": "scripts/gen-fixtures.sh",
+  "notes": "Colors are pure RGB before H.264 yuv420p encoding; compare with tolerance. Volumes are dBFS from ffmpeg volumedetect.",
+  "fixtures": [
+    {
+      "name": "red_2s.mp4",
+      "kind": "video",
+      "path": "videos/red_2s.mp4",
+      "duration": 2,
+      "width": 320,
+      "height": 240,
+      "fps": 25,
+      "color": "#FF0000",
+      "audio": {
+        "frequency_hz": 440,
+        "mean_volume_db": -9.03,
+        "max_volume_db": -6.02
+      },
+      "description": "Solid red video with a 440 Hz sine tone"
+    },
+    {
+      "name": "blue_2s_30fps.mp4",
+      "kind": "video",
+      "path": "videos/blue_2s_30fps.mp4",
+      "duration": 2,
+      "width": 640,
+      "height": 360,
+      "fps": 30,
+      "color": "#0000FF",
+      "audio": {
+        "silent": true
+      },
+      "description": "Solid blue 16:9 video at 30 fps with a silent audio track"
+    },
+    {
+      "name": "magenta_wide_2s.mp4",
+      "kind": "video",
+      "path": "videos/magenta_wide_2s.mp4",
+      "duration": 2,
+      "width": 640,
+      "height": 160,
+      "fps": 25,
+      "color": "#FF00FF",
+      "audio": null,
+      "description": "Very wide (4:1) magenta video without audio, for resizeMode tests"
+    },
+    {
+      "name": "red.png",
+      "kind": "image",
+      "path": "images/red.png",
+      "width": 320,
+      "height": 240,
+      "color": "#FF0000",
+      "description": "Solid red image"
+    },
+    {
+      "name": "blue.png",
+      "kind": "image",
+      "path": "images/blue.png",
+      "width": 320,
+      "height": 240,
+      "color": "#0000FF",
+      "description": "Solid blue image"
+    },
+    {
+      "name": "magenta_wide.png",
+      "kind": "image",
+      "path": "images/magenta_wide.png",
+      "width": 640,
+      "height": 160,
+      "color": "#FF00FF",
+      "description": "Very wide (4:1) magenta image, for resizeMode tests"
+    },
+    {
+      "name": "tone_1000_2s.wav",
+      "kind": "audio",
+      "path": "audio/tone_1000_2s.wav",
+      "duration": 2,
+      "audio": {
+        "frequency_hz": 1000,
+        "mean_volume_db": -15.05,
+        "max_volume_db": -12.04
+      },
+      "description": "2 s mono 1000 Hz sine, amplitude 0.25"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: patrick-sh <thangphung1310@gmail.com>
+Date: Sun, 6 Dec 2026 11:00:00 +0700
+Subject: [PATCH] mutation: GIF output takes the first video frame rate instead
+ of the 10 fps GIF default
+
+File: src/index.ts:167
+Original: GIF default (10 fps) is checked before the first video frame rate
+Mutant:   first video frame rate is checked before the GIF default
+---
+ src/index.ts | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/src/index.ts b/src/index.ts
+index 87f2725..c4c1b98 100644
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -164,12 +164,12 @@ async function Editly(input: ConfigurationOptions): Promise<void> {
+   } else if (requestedFps && typeof requestedFps === "number") {
+     fps = requestedFps;
+     framerateStr = String(requestedFps);
+-  } else if (isGif) {
+-    fps = 10;
+-    framerateStr = String(fps);
+   } else if (firstVideoFramerateStr) {
+     fps = parseFps(firstVideoFramerateStr) ?? 25;
+     framerateStr = firstVideoFramerateStr;
++  } else if (isGif) {
++    fps = 10;
++    framerateStr = String(fps);
+   } else {
+     fps = 25;
+     framerateStr = String(fps);
+-- 
+2.52.0
+

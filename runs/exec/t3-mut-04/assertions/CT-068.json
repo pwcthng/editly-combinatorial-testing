@@ -1,0 +1,90 @@
+[
+  {
+    "test_id": "CT-068",
+    "layer": "EXIT",
+    "name": "exit_code",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "test_id": "CT-068",
+    "layer": "META",
+    "name": "decodable",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-068",
+    "layer": "META",
+    "name": "duration",
+    "expected": {
+      "seconds": 4,
+      "tolerance": 0.15
+    },
+    "actual": 4,
+    "passed": true
+  },
+  {
+    "test_id": "CT-068",
+    "layer": "META",
+    "name": "size",
+    "expected": {
+      "width": 640,
+      "height": 640
+    },
+    "actual": {
+      "width": 640,
+      "height": 640
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-068",
+    "layer": "META",
+    "name": "fps",
+    "expected": {
+      "fps": 15,
+      "tolerance": 0.01
+    },
+    "actual": 15,
+    "passed": true
+  },
+  {
+    "test_id": "CT-068",
+    "layer": "FRAME",
+    "name": "color@2s:center",
+    "expected": {
+      "color": "#0000FF",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FD00FC",
+      "distance": 253
+    },
+    "passed": false
+  },
+  {
+    "test_id": "CT-068",
+    "layer": "FRAME",
+    "name": "color@2s:top",
+    "expected": {
+      "color": "#FF00FF",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FD00FC",
+      "distance": 3
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-068",
+    "layer": "AUDIO",
+    "name": "has_audio",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  }
+]

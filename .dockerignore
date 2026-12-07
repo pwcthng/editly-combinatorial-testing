@@ -1,0 +1,9 @@
+node_modules
+editly/node_modules
+editly/dist
+runs
+fixtures/videos
+fixtures/images
+fixtures/audio
+.git
+.env

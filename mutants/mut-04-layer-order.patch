@@ -1,0 +1,28 @@
+From 46942b8dfdd8287eba3e49517fdec78bce0fa30d Mon Sep 17 00:00:00 2001
+From: patrick-sh <thangphung1310@gmail.com>
+Date: Tue, 24 Nov 2026 20:29:54 +0700
+Subject: [PATCH] mutation: layers drawn in reverse order (first layer on top)
+
+File: src/frameSource.ts:28
+Original: const visualLayers = layers.filter((layer) => layer.type !== "audio");
+Mutant:   const visualLayers = layers.filter((layer) => layer.type !== "audio").reverse();
+---
+ src/frameSource.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/frameSource.ts b/src/frameSource.ts
+index 90c3954..be19401 100644
+--- a/src/frameSource.ts
++++ b/src/frameSource.ts
+@@ -25,7 +25,7 @@ export async function createFrameSource({
+ }: FrameSourceOptions) {
+   const { layers, duration } = clip;
+ 
+-  const visualLayers = layers.filter((layer) => layer.type !== "audio");
++  const visualLayers = layers.filter((layer) => layer.type !== "audio").reverse();
+ 
+   const layerFrameSources = await pMap(
+     visualLayers,
+-- 
+2.52.0
+

@@ -1,0 +1,14 @@
+{
+  "test_id": "CT-013",
+  "exit_code": 0,
+  "stdout": "ffmpeg version 5.1.9\nffprobe version 5.1.9\n640x640 30fps\n  0%   6%  13%  20%  26%  33%  40%  46%  53%  60%  66%  73%  80% Done with transition, switching to next transitionFromClip (1)\n 80%  86%  93% 100% Done with transition, switching to next transitionFromClip (2)\nNo more transitionFromClip, done\n\nDone. Output file can be found at:\n/app/runs/.cache/68adea8161fb8753/out.mp4\n",
+  "stderr": "",
+  "duration_ms": 1791,
+  "output_path": "/app/runs/.cache/68adea8161fb8753/out.mp4",
+  "timed_out": false,
+  "spec_path": "/app/runs/exec/t2-main/specs/CT-013.json5",
+  "editly_ref": "main",
+  "editly_commit": "dc46674052eacd15ef6e0f563a58eb378b3804ad",
+  "cache_key": "68adea8161fb8753",
+  "cached": false
+}

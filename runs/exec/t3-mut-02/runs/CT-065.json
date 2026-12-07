@@ -1,0 +1,14 @@
+{
+  "test_id": "CT-065",
+  "exit_code": 0,
+  "stdout": "ffmpeg version 5.1.9\nffprobe version 5.1.9\n320x320 10fps\n  0%  25%  50%  75% 100% Done with transition, switching to next transitionFromClip (1)\nNo more transitionFromClip, done\n\nDone. Output file can be found at:\n/app/runs/.cache/9048fd86016210e5/out.gif\n",
+  "stderr": "",
+  "duration_ms": 616,
+  "output_path": "/app/runs/.cache/9048fd86016210e5/out.gif",
+  "timed_out": false,
+  "spec_path": "/app/runs/exec/t3-mut-02/specs/CT-065.json5",
+  "editly_ref": "mut-02",
+  "editly_commit": "1cc65460f0557e2b207fb63f076d34839b5f27a4",
+  "cache_key": "9048fd86016210e5",
+  "cached": true
+}

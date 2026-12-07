@@ -1,0 +1,66 @@
+{
+  "suite": "t1",
+  "editly_ref": "mut-06",
+  "started_at": "2026-12-06T18:52:33.859Z",
+  "finished_at": "2026-12-06T18:52:41.374Z",
+  "tests": [
+    {
+      "test_id": "CT-001",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-001 media=video_red size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-002",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-002 media=video_blue30 size=w320 fps=15 resizeMode=contain duration=1.5 cutFrom=0.5 clips=2 overlay=image audio=source outputVolume=0 format=mp4",
+      "status": "failed",
+      "executable": true,
+      "failure_messages": [
+        "QcAssertionError: QcAssertionError: 3 assertion(s) failed\n  [FRAME] color@0.75s:center: expected {\"color\":\"#0000FF\",\"tolerance\":25}, actual {\"color\":\"#FDFE00\",\"distance\":255}\n  [FRAME] color@0.75s:top: expected {\"color\":\"#0000FF\",\"tolerance\":25}, actual {\"color\":\"#FDFE00\",\"distance\":255}\n  [FRAME] color@2s:center: expected {\"color\":\"#FFFF00\",\"tolerance\":25}, actual {\"color\":\"#0000FD\",\"distance\":255}\n    at assertAll (/app/src/validators/assert.ts:100:30)\n    at /app/tests/editly/harness.ts:28:9\n    at file:///app/node_modules/.pnpm/@vitest+runner@3.2.7/node_modules/@vitest/runner/dist/chunk-hooks.js:752:20"
+      ]
+    },
+    {
+      "test_id": "CT-003",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-003 media=video_wide size=320x240 fps=30 resizeMode=cover duration=auto cutFrom=0 clips=1 overlay=none audio=music outputVolume=0.5 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-004",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-004 media=image_red size=360x360 fps=auto resizeMode=stretch duration=auto cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=gif",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-005",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-005 media=image_wide size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-006",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-006 media=fill size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-007",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-007 media=video_red size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=source+music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+From 30a19d85bb273cfe695a67dcafb4ad8a2b976e44 Mon Sep 17 00:00:00 2001
+From: patrick-sh <thangphung1310@gmail.com>
+Date: Tue, 24 Nov 2026 20:29:55 +0700
+Subject: [PATCH] mutation: clips processed in reverse order
+
+File: src/parseConfig.ts:122
+Original: let clipsOut: ProcessedClip[] = await pMap(
+clips,
+Mutant:   let clipsOut: ProcessedClip[] = await pMap(
+[...clips].reverse(),
+---
+ src/parseConfig.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/parseConfig.ts b/src/parseConfig.ts
+index fe8cfbe..833e889 100644
+--- a/src/parseConfig.ts
++++ b/src/parseConfig.ts
+@@ -120,7 +120,7 @@ export default async function parseConfig({
+   const detachedAudioByClip: Record<number, AudioTrack[]> = {};
+ 
+   let clipsOut: ProcessedClip[] = await pMap(
+-    clips,
++    [...clips].reverse(),
+     async (clip, clipIndex) => {
+       const { layers } = clip;
+       const transition = new Transition(clip.transition, clipIndex === clips.length - 1);
+-- 
+2.52.0
+

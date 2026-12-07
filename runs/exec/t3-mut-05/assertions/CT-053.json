@@ -1,0 +1,88 @@
+[
+  {
+    "test_id": "CT-053",
+    "layer": "EXIT",
+    "name": "exit_code",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "test_id": "CT-053",
+    "layer": "META",
+    "name": "decodable",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-053",
+    "layer": "META",
+    "name": "duration",
+    "expected": {
+      "seconds": 4,
+      "tolerance": 0.15
+    },
+    "actual": 4,
+    "passed": true
+  },
+  {
+    "test_id": "CT-053",
+    "layer": "META",
+    "name": "size",
+    "expected": {
+      "width": 320,
+      "height": 320
+    },
+    "actual": {
+      "width": 320,
+      "height": 320
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-053",
+    "layer": "META",
+    "name": "fps",
+    "expected": {
+      "fps": 25,
+      "tolerance": 0.01
+    },
+    "actual": 25,
+    "passed": true
+  },
+  {
+    "test_id": "CT-053",
+    "layer": "FRAME",
+    "name": "color@2s:center",
+    "expected": {
+      "color": "#0000FF",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#0000FD",
+      "distance": 2
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-053",
+    "layer": "AUDIO",
+    "name": "has_audio",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-053",
+    "layer": "AUDIO",
+    "name": "silent@0.2-3.8s",
+    "expected": {
+      "maxMeanDb": -60
+    },
+    "actual": {
+      "meanDb": -27.1
+    },
+    "passed": false
+  }
+]

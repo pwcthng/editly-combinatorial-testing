@@ -1,0 +1,22 @@
+name: editly-ct
+
+services:
+  qc:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: editly-ct:local
+    working_dir: /app
+    volumes:
+      - .:/app
+      - qc_node_modules:/app/node_modules
+      - editly_node_modules:/app/editly/node_modules
+    env_file:
+      - path: .env
+        required: false
+    stdin_open: true
+    tty: true
+
+volumes:
+  qc_node_modules:
+  editly_node_modules:

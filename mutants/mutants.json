@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mut-01",
+    "kind": "mutant",
+    "editly_ref": "mut-01-duration",
+    "description": "Video layer duration ignores cutFrom (cutTo used instead of cutTo - cutFrom)",
+    "location": "editly/src/parseConfig.ts:150",
+    "trigger": "video layer \u00d7 cutFrom > 0 \u00d7 clip duration not set"
+  },
+  {
+    "id": "mut-02",
+    "kind": "mutant",
+    "editly_ref": "mut-02-fps",
+    "description": "Default frame rate hard-coded to 25 instead of the first video's frame rate",
+    "location": "editly/src/index.ts:172",
+    "trigger": "fps not set \u00d7 30 fps first video \u00d7 MP4 output"
+  },
+  {
+    "id": "mut-03",
+    "kind": "mutant",
+    "editly_ref": "mut-03-resize",
+    "description": "Inverted aspect comparison in contain resize; media overflows instead of letterboxing",
+    "location": "editly/src/sources/video.ts:56",
+    "trigger": "video layer \u00d7 resizeMode contain \u00d7 frame aspect differs from the video"
+  },
+  {
+    "id": "mut-04",
+    "kind": "mutant",
+    "editly_ref": "mut-04-layer-order",
+    "description": "Layers drawn in reverse order (first layer on top)",
+    "location": "editly/src/frameSource.ts:28",
+    "trigger": "image overlay \u00d7 main layer of another color"
+  },
+  {
+    "id": "mut-05",
+    "kind": "mutant",
+    "editly_ref": "mut-05-volume",
+    "description": "outputVolume truthiness check ignores outputVolume 0 (mute)",
+    "location": "editly/src/audio.ts:254",
+    "trigger": "outputVolume 0 \u00d7 background audio (mixing branch)"
+  },
+  {
+    "id": "mut-06",
+    "kind": "mutant",
+    "editly_ref": "mut-06-clip-order",
+    "description": "Clips processed in reverse order",
+    "location": "editly/src/parseConfig.ts:122",
+    "trigger": "more than one clip"
+  },
+  {
+    "id": "mut-07",
+    "kind": "mutant",
+    "editly_ref": "mut-07-gif-fps",
+    "description": "GIF output takes the first video's frame rate instead of the 10 fps GIF default",
+    "location": "editly/src/index.ts:167",
+    "trigger": "format gif \u00d7 fps not set \u00d7 video layer"
+  },
+  {
+    "id": "bug-01",
+    "kind": "real",
+    "editly_ref": "main",
+    "description": "Real Editly bug: the video layer's layerDuration is overwritten by the clip duration, so speedFactor is always 1. A clip shorter than its video cuts the picture instead of speeding it up, while the source audio keeps its full length: the output is longer than the clip and audio is out of sync (README: the video should be sped up to fit clip.duration)",
+    "location": "editly/src/parseConfig.ts:191",
+    "trigger": "video \u00d7 clip duration shorter than the video (duration 1.5, cutFrom 0) \u00d7 source audio"
+  }
+]

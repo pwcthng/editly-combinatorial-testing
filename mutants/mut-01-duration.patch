@@ -1,0 +1,29 @@
+From d617f144e31c628054a6fb3da24ae6ac0629999d Mon Sep 17 00:00:00 2001
+From: patrick-sh <thangphung1310@gmail.com>
+Date: Tue, 24 Nov 2026 20:29:54 +0700
+Subject: [PATCH] mutation: video layer duration ignores cutFrom (uses cutTo
+ instead of cutTo - cutFrom)
+
+File: src/parseConfig.ts:150
+Original: const layerDuration = cutTo - cutFrom;
+Mutant:   const layerDuration = cutTo;
+---
+ src/parseConfig.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/parseConfig.ts b/src/parseConfig.ts
+index fe8cfbe..3c766c9 100644
+--- a/src/parseConfig.ts
++++ b/src/parseConfig.ts
+@@ -147,7 +147,7 @@ export default async function parseConfig({
+               cutTo = Math.min(cutTo, fileDuration);
+               assert(cutFrom < cutTo, "cutFrom must be lower than cutTo");
+ 
+-              const layerDuration = cutTo - cutFrom;
++              const layerDuration = cutTo;
+ 
+               const isRotated = rotation && [-90, 90, 270, -270].includes(rotation);
+               const inputWidth = isRotated ? heightIn : widthIn;
+-- 
+2.52.0
+

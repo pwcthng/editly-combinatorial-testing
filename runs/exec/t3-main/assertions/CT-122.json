@@ -1,0 +1,99 @@
+[
+  {
+    "test_id": "CT-122",
+    "layer": "EXIT",
+    "name": "exit_code",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "test_id": "CT-122",
+    "layer": "META",
+    "name": "decodable",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-122",
+    "layer": "META",
+    "name": "duration",
+    "expected": {
+      "seconds": 2,
+      "tolerance": 0.15
+    },
+    "actual": 2,
+    "passed": true
+  },
+  {
+    "test_id": "CT-122",
+    "layer": "META",
+    "name": "size",
+    "expected": {
+      "width": 320,
+      "height": 240
+    },
+    "actual": {
+      "width": 320,
+      "height": 240
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-122",
+    "layer": "META",
+    "name": "fps",
+    "expected": {
+      "fps": 25,
+      "tolerance": 0.01
+    },
+    "actual": 25,
+    "passed": true
+  },
+  {
+    "test_id": "CT-122",
+    "layer": "FRAME",
+    "name": "color@1s:center",
+    "expected": {
+      "color": "#FF00FF",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FB00FB",
+      "distance": 4
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-122",
+    "layer": "AUDIO",
+    "name": "has_audio",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-122",
+    "layer": "AUDIO",
+    "name": "frequency@0.2-1.8s",
+    "expected": {
+      "hz": 1000,
+      "tolerance": 20
+    },
+    "actual": 1000,
+    "passed": true
+  },
+  {
+    "test_id": "CT-122",
+    "layer": "AUDIO",
+    "name": "audible@0.2-1.8s",
+    "expected": {
+      "minMeanDb": -45
+    },
+    "actual": {
+      "meanDb": -24.1
+    },
+    "passed": true
+  }
+]

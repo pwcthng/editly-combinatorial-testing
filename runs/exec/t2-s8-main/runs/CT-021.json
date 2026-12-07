@@ -1,0 +1,14 @@
+{
+  "test_id": "CT-021",
+  "exit_code": 0,
+  "stdout": "ffmpeg version 5.1.9\nffprobe version 5.1.9\nExtracting audio/silence from all clips\nMixing clip audio with arbitrary audio\n640x640 25fps\n  0%  10%  20%  30%  40%  50%  60%  70%  80%  90% 100% Done with transition, switching to next transitionFromClip (1)\nNo more transitionFromClip, done\n\nDone. Output file can be found at:\n/app/runs/.cache/eef73bc03c36ecae/out.mp4\n",
+  "stderr": "",
+  "duration_ms": 945,
+  "output_path": "/app/runs/.cache/eef73bc03c36ecae/out.mp4",
+  "timed_out": false,
+  "spec_path": "/app/runs/exec/t2-s8-main/specs/CT-021.json5",
+  "editly_ref": "main",
+  "editly_commit": "dc46674052eacd15ef6e0f563a58eb378b3804ad",
+  "cache_key": "eef73bc03c36ecae",
+  "cached": false
+}

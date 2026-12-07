@@ -1,0 +1,79 @@
+[
+  {
+    "test_id": "CT-079",
+    "layer": "EXIT",
+    "name": "exit_code",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "test_id": "CT-079",
+    "layer": "META",
+    "name": "decodable",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-079",
+    "layer": "META",
+    "name": "duration",
+    "expected": {
+      "seconds": 4,
+      "tolerance": 0.15
+    },
+    "actual": 4.01,
+    "passed": true
+  },
+  {
+    "test_id": "CT-079",
+    "layer": "META",
+    "name": "size",
+    "expected": {
+      "width": 360,
+      "height": 360
+    },
+    "actual": {
+      "width": 360,
+      "height": 360
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-079",
+    "layer": "FRAME",
+    "name": "color@2s:center",
+    "expected": {
+      "color": "#FF00FF",
+      "tolerance": 35
+    },
+    "actual": {
+      "color": "#FF00FE",
+      "distance": 1
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-079",
+    "layer": "FRAME",
+    "name": "color@2s:top",
+    "expected": {
+      "color": "#FF00FF",
+      "tolerance": 35
+    },
+    "actual": {
+      "color": "#FF00FE",
+      "distance": 1
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-079",
+    "layer": "AUDIO",
+    "name": "has_audio",
+    "expected": false,
+    "actual": false,
+    "passed": true
+  }
+]

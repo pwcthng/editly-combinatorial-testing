@@ -1,0 +1,64 @@
+{
+  "suite": "t1",
+  "editly_ref": "mut-03",
+  "started_at": "2026-12-06T18:40:24.079Z",
+  "finished_at": "2026-12-06T18:40:31.522Z",
+  "tests": [
+    {
+      "test_id": "CT-001",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-001 media=video_red size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-002",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-002 media=video_blue30 size=w320 fps=15 resizeMode=contain duration=1.5 cutFrom=0.5 clips=2 overlay=image audio=source outputVolume=0 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-003",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-003 media=video_wide size=320x240 fps=30 resizeMode=cover duration=auto cutFrom=0 clips=1 overlay=none audio=music outputVolume=0.5 format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-004",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-004 media=image_red size=360x360 fps=auto resizeMode=stretch duration=auto cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=gif",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-005",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-005 media=image_wide size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-006",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-006 media=fill size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=none outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    },
+    {
+      "test_id": "CT-007",
+      "file": "tests/editly/suite.test.ts",
+      "title": "t1 CT-007 media=video_red size=auto fps=auto resizeMode=auto duration=auto cutFrom=0 clips=1 overlay=none audio=source+music outputVolume=auto format=mp4",
+      "status": "passed",
+      "executable": true,
+      "failure_messages": []
+    }
+  ]
+}

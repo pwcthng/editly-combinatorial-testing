@@ -1,0 +1,14 @@
+{
+  "test_id": "CT-032",
+  "exit_code": 0,
+  "stdout": "ffmpeg version 5.1.9\nffprobe version 5.1.9\nExtracting audio/silence from all clips\nMixing clip audio with arbitrary audio\n320x240 15fps\n  0%  26%  53% Done with transition, switching to next transitionFromClip (1)\n 80% Done with transition, switching to next transitionFromClip (2)\nNo more transitionFromClip, done\n\nDone. Output file can be found at:\n/app/runs/.cache/1b8e3b05bd479c53/out.mp4\n",
+  "stderr": "av_interleaved_write_frame(): Connection reset by peer\n    Last message repeated 1 times\nError writing trailer of pipe:: Connection reset by peer\nError closing file pipe:: Connection reset by peer\n",
+  "duration_ms": 788,
+  "output_path": "/app/runs/.cache/1b8e3b05bd479c53/out.mp4",
+  "timed_out": false,
+  "spec_path": "/app/runs/exec/random-n33-s1-mut-04/specs/CT-032.json5",
+  "editly_ref": "mut-04",
+  "editly_commit": "46942b8dfdd8287eba3e49517fdec78bce0fa30d",
+  "cache_key": "1b8e3b05bd479c53",
+  "cached": false
+}

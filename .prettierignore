@@ -1,0 +1,9 @@
+node_modules
+dist
+editly
+runs
+fixtures/videos
+fixtures/images
+fixtures/audio
+pnpm-lock.yaml
+*.md

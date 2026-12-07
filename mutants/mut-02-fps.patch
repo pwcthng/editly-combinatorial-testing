@@ -1,0 +1,29 @@
+From 1cc65460f0557e2b207fb63f076d34839b5f27a4 Mon Sep 17 00:00:00 2001
+From: patrick-sh <thangphung1310@gmail.com>
+Date: Tue, 24 Nov 2026 20:29:54 +0700
+Subject: [PATCH] mutation: default frame rate hard-coded to 25 instead of the
+ first video's frame rate
+
+File: src/index.ts:172
+Original: framerateStr = firstVideoFramerateStr;
+Mutant:   framerateStr = "25";
+---
+ src/index.ts | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/index.ts b/src/index.ts
+index 87f2725..0bd2068 100644
+--- a/src/index.ts
++++ b/src/index.ts
+@@ -169,7 +169,7 @@ async function Editly(input: ConfigurationOptions): Promise<void> {
+     framerateStr = String(fps);
+   } else if (firstVideoFramerateStr) {
+     fps = parseFps(firstVideoFramerateStr) ?? 25;
+-    framerateStr = firstVideoFramerateStr;
++    framerateStr = "25";
+   } else {
+     fps = 25;
+     framerateStr = String(fps);
+-- 
+2.52.0
+

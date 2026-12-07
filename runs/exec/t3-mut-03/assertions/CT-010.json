@@ -1,0 +1,128 @@
+[
+  {
+    "test_id": "CT-010",
+    "layer": "EXIT",
+    "name": "exit_code",
+    "expected": 0,
+    "actual": 0,
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "META",
+    "name": "decodable",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "META",
+    "name": "duration",
+    "expected": {
+      "seconds": 3,
+      "tolerance": 0.15
+    },
+    "actual": 3,
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "META",
+    "name": "size",
+    "expected": {
+      "width": 320,
+      "height": 240
+    },
+    "actual": {
+      "width": 320,
+      "height": 240
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "META",
+    "name": "fps",
+    "expected": {
+      "fps": 30,
+      "tolerance": 0.01
+    },
+    "actual": 30,
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "FRAME",
+    "name": "color@1s:center",
+    "expected": {
+      "color": "#FF0000",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FC0000",
+      "distance": 3
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "FRAME",
+    "name": "color@1s:top",
+    "expected": {
+      "color": "#FF0000",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FC0000",
+      "distance": 3
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "FRAME",
+    "name": "color@2.5s:center",
+    "expected": {
+      "color": "#FFFF00",
+      "tolerance": 25
+    },
+    "actual": {
+      "color": "#FDFE00",
+      "distance": 2
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "AUDIO",
+    "name": "has_audio",
+    "expected": true,
+    "actual": true,
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "AUDIO",
+    "name": "audible@0.2-1.8s",
+    "expected": {
+      "minMeanDb": -45
+    },
+    "actual": {
+      "meanDb": -20.1
+    },
+    "passed": true
+  },
+  {
+    "test_id": "CT-010",
+    "layer": "AUDIO",
+    "name": "silent@2.2-2.8s",
+    "expected": {
+      "maxMeanDb": -60
+    },
+    "actual": {
+      "meanDb": -91
+    },
+    "passed": true
+  }
+]
